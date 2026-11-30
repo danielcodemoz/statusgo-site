@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://statusgo.danielpro.dev/sitemap.xml

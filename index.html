@@ -1,10 +1,224 @@
 <!doctype html>
-<html lang="pt-MZ">
+<html lang="pt-MZ" data-theme="dark" data-lang="pt">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Em breve</title>
-<style>body{font-family:system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;margin:0;background:#0f172a;color:#e2e8f0}main{text-align:center;padding:2rem}</style>
+<title>StatusGo — guarda os estados do WhatsApp que já viste</title>
+<meta name="description" content="StatusGo é uma app Android que guarda no teu telemóvel os estados do WhatsApp que já abriste. Organiza por pessoa, cofre privado e lembretes para publicar. Tudo fica no aparelho.">
+<meta name="author" content="Daniel Marcos">
+<meta name="theme-color" content="#0b1214">
+<meta name="color-scheme" content="dark light">
+<link rel="canonical" href="https://statusgo.danielpro.dev/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="StatusGo">
+<meta property="og:locale" content="pt_MZ">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:url" content="https://statusgo.danielpro.dev/">
+<meta property="og:title" content="StatusGo — guarda os estados do WhatsApp que já viste">
+<meta property="og:description" content="App Android para guardar, organizar e voltar a publicar os estados do WhatsApp que já viste. Os ficheiros ficam no teu telemóvel.">
+<meta property="og:image" content="https://statusgo.danielpro.dev/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://statusgo.danielpro.dev/assets/og.jpg">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="css/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "StatusGo",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Android 8.0+",
+  "softwareVersion": "1.1.0",
+  "inLanguage": ["pt", "en"],
+  "url": "https://statusgo.danielpro.dev/",
+  "image": "https://statusgo.danielpro.dev/assets/icon-512.png",
+  "description": "Guarda no telemóvel os estados do WhatsApp que já viste, organiza-os por pessoa e lembra-te de os publicar.",
+  "author": { "@type": "Person", "name": "Daniel Marcos", "url": "https://danielpro.dev" }
+}
+</script>
+<script>
+(function () {
+  var r = document.documentElement, t = null, l = null;
+  try {
+    var q = new URLSearchParams(location.search);
+    t = q.get("theme") || localStorage.getItem("statusgo-theme");
+    l = q.get("lang") || localStorage.getItem("statusgo-lang");
+  } catch (e) {}
+  if (t !== "light" && t !== "dark") t = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+  if (l !== "en" && l !== "pt") l = (navigator.language || "pt").toLowerCase().indexOf("pt") === 0 ? "pt" : "en";
+  r.setAttribute("data-theme", t);
+  r.setAttribute("data-lang", l);
+  r.lang = l === "en" ? "en" : "pt-MZ";
+  r.classList.add("js");
+})();
+</script>
 </head>
-<body><main><h1>Em breve</h1><p>Site em construção — Danielpro.</p></main></body>
+<body>
+<a class="skip" href="#conteudo"><span class="pt">Saltar para o conteúdo</span><span class="en">Skip to content</span></a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#topo">
+      <img src="assets/icon-64.png" width="36" height="36" alt="">
+      <span>StatusGo</span>
+    </a>
+    <nav class="nav" aria-label="Secções">
+      <a href="#funcionalidades"><span class="pt">Funcionalidades</span><span class="en">Features</span></a>
+      <a href="#ecras"><span class="pt">Ecrãs</span><span class="en">Screens</span></a>
+      <a href="#privacidade"><span class="pt">Privacidade</span><span class="en">Privacy</span></a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="controls">
+      <div class="seg" role="group" aria-label="Idioma / Language">
+        <button type="button" data-set-lang="pt" aria-pressed="true">PT</button>
+        <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button type="button" class="icon-btn" id="theme-btn" aria-label="Tema / Theme">
+        <svg class="sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" id="topo">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="pt">App Android · Português e inglês</span><span class="en">Android app · Portuguese and English</span></p>
+      <h1>
+        <span class="pt">Guarda os estados do WhatsApp que já viste.</span>
+        <span class="en">Keep the WhatsApp statuses you have already seen.</span>
+      </h1>
+      <p class="lead">
+        <span class="pt">Os estados desaparecem em cerca de 24 horas. O StatusGo copia para o teu telemóvel as fotos e os vídeos que já abriste, organiza-os por pessoa e ajuda-te a voltar a publicá-los.</span>
+        <span class="en">Statuses disappear after about 24 hours. StatusGo copies the photos and videos you have already opened to your phone, sorts them by person and helps you post them again.</span>
+      </p>
+      <div class="cta-row">
+        <span class="btn btn-primary is-disabled" aria-disabled="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="pt">APK Android: em breve</span><span class="en">Android APK: coming soon</span>
+        </span>
+        <a class="btn btn-ghost" href="#funcionalidades"><span class="pt">Ver o que faz</span><span class="en">See what it does</span></a>
+      </div>
+      <p class="fine"><span class="pt">Android 8.0 ou mais recente. Funciona com WhatsApp e WhatsApp Business.</span><span class="en">Android 8.0 or newer. Works with WhatsApp and WhatsApp Business.</span></p>
+    </div>
+    <div class="hero-phone">
+      <div class="phone"><img src="assets/shots/feed.webp" width="540" height="1171" alt="Ecrã Estados do StatusGo com a galeria de estados disponíveis" data-alt-en="StatusGo Statuses screen with the gallery of available statuses"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="funcionalidades">
+  <div class="wrap">
+    <h2><span class="pt">O que o StatusGo faz</span><span class="en">What StatusGo does</span></h2>
+    <div class="cards">
+      <article class="card">
+        <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h14v16l-7-4-7 4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+        <h3><span class="pt">Guardar com um toque</span><span class="en">Save in one tap</span></h3>
+        <p><span class="pt">Guarda uma foto, um vídeo, vários seleccionados ou todos os que estão a expirar. Cada cópia é verificada antes de aparecer como guardada.</span><span class="en">Save one photo, one video, several selected or everything that is expiring. Every copy is verified before it shows as saved.</span></p>
+      </article>
+      <article class="card">
+        <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M5 20c.8-3.5 3.6-5.5 7-5.5s6.2 2 7 5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+        <h3><span class="pt">Pastas por pessoa</span><span class="en">Folders by person</span></h3>
+        <p><span class="pt">Dá um nome a um estado e junta os outros da mesma pessoa. Não há reconhecimento facial: tu confirmas sempre.</span><span class="en">Name a status and group the others from the same person. There is no face recognition: you always confirm.</span></p>
+      </article>
+      <article class="card">
+        <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 10V7a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></div>
+        <h3><span class="pt">Cofre privado</span><span class="en">Private vault</span></h3>
+        <p><span class="pt">Guarda fora da galeria, num espaço só da app. Podes proteger toda a aplicação com impressão digital ou rosto.</span><span class="en">Save outside the gallery, in app-only storage. You can protect the whole app with fingerprint or face unlock.</span></p>
+      </article>
+      <article class="card">
+        <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="7" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 9v4l2.5 2M9 3h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+        <h3><span class="pt">Lembretes para publicar</span><span class="en">Posting reminders</span></h3>
+        <p><span class="pt">Escolhe um item guardado e uma hora. O StatusGo lembra-te e abre o WhatsApp; a publicação final é sempre tua.</span><span class="en">Pick a saved item and a time. StatusGo reminds you and opens WhatsApp; the final post is always yours.</span></p>
+      </article>
+      <article class="card">
+        <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h10M4 17h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+        <h3><span class="pt">Filtros e pesquisa</span><span class="en">Filters and search</span></h3>
+        <p><span class="pt">Fotos, vídeos, a expirar, favoritos, hoje ou uma data. Pesquisa por nome ou ficheiro, em grelha ou lista.</span><span class="en">Photos, videos, expiring, favourites, today or a date. Search by name or file, in a grid or a list.</span></p>
+      </article>
+      <article class="card">
+        <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 4a12 12 0 0 1 0 16M12 4a12 12 0 0 0 0 16M4 12h16" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></div>
+        <h3><span class="pt">Português e inglês</span><span class="en">Portuguese and English</span></h3>
+        <p><span class="pt">Interface em português de Moçambique e em inglês, com tema escuro ou claro e cor de destaque à escolha.</span><span class="en">Interface in Mozambican Portuguese and in English, with a dark or light theme and your choice of accent colour.</span></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="ecras">
+  <div class="wrap">
+    <h2><span class="pt">Ecrãs reais da app</span><span class="en">Real app screens</span></h2>
+    <p class="section-lead"><span class="pt">Capturas reais da versão 1.1.0, com imagens de exemplo.</span><span class="en">Real captures of version 1.1.0, with sample images.</span></p>
+    <div class="shots">
+      <figure><div class="phone"><img loading="lazy" src="assets/shots/onboarding.webp" width="540" height="1171" alt="Primeiro ecrã de introdução do StatusGo" data-alt-en="StatusGo first intro screen"></div><figcaption><span class="pt">Introdução</span><span class="en">Intro</span></figcaption></figure>
+      <figure><div class="phone"><img loading="lazy" src="assets/shots/feed.webp" width="540" height="1171" alt="Galeria de estados disponíveis" data-alt-en="Gallery of available statuses"></div><figcaption><span class="pt">Estados</span><span class="en">Statuses</span></figcaption></figure>
+      <figure><div class="phone"><img loading="lazy" src="assets/shots/viewer.webp" width="540" height="1171" alt="Visualizador com acções para guardar, partilhar e publicar" data-alt-en="Viewer with save, share and post actions"></div><figcaption><span class="pt">Visualizador</span><span class="en">Viewer</span></figcaption></figure>
+      <figure><div class="phone"><img loading="lazy" src="assets/shots/settings.webp" width="540" height="1171" alt="Definições com idioma, tema e cofre" data-alt-en="Settings with language, theme and vault"></div><figcaption><span class="pt">Definições</span><span class="en">Settings</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="privacidade">
+  <div class="wrap two-col">
+    <div>
+      <h2><span class="pt">Os teus ficheiros ficam no teu telemóvel.</span><span class="en">Your files stay on your phone.</span></h2>
+      <p><span class="pt">O StatusGo não tem servidor nem conta. Não envia fotos, vídeos nem nomes para lado nenhum.</span><span class="en">StatusGo has no server and no account. It does not upload photos, videos or names anywhere.</span></p>
+    </div>
+    <ul class="checks">
+      <li><span class="pt">Só vê estados que já abriste no WhatsApp; não pesquisa ninguém por número.</span><span class="en">It only sees statuses you already opened in WhatsApp; it never looks anyone up by number.</span></li>
+      <li><span class="pt">Acesso apenas à pasta .Statuses que escolheres, e podes retirá-lo quando quiseres.</span><span class="en">Access only to the .Statuses folder you choose, and you can revoke it at any time.</span></li>
+      <li><span class="pt">Não publica sozinho: o WhatsApp pede sempre a tua confirmação.</span><span class="en">It never posts on its own: WhatsApp always asks for your confirmation.</span></li>
+      <li><span class="pt">Guarda apenas o que tens direito a guardar e respeita a privacidade de quem publicou.</span><span class="en">Only keep what you are entitled to keep, and respect the privacy of whoever posted it.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section section-alt" id="como">
+  <div class="wrap">
+    <h2><span class="pt">Como começar</span><span class="en">Getting started</span></h2>
+    <ol class="steps">
+      <li><strong><span class="pt">Vê os estados no WhatsApp</span><span class="en">View statuses in WhatsApp</span></strong><span class="pt">O WhatsApp guarda uma cópia temporária no telemóvel.</span><span class="en">WhatsApp keeps a temporary copy on the phone.</span></li>
+      <li><strong><span class="pt">Escolhe a pasta .Statuses</span><span class="en">Choose the .Statuses folder</span></strong><span class="pt">Uma vez, na introdução do StatusGo.</span><span class="en">Once, during the StatusGo intro.</span></li>
+      <li><strong><span class="pt">Guarda o que importa</span><span class="en">Save what matters</span></strong><span class="pt">Na galeria do telemóvel ou no cofre privado.</span><span class="en">To the phone gallery or the private vault.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="download-band section" id="descarregar">
+  <div class="wrap download-inner">
+    <img src="assets/icon-192.png" width="96" height="96" alt="">
+    <div>
+      <h2><span class="pt">StatusGo para Android</span><span class="en">StatusGo for Android</span></h2>
+      <p><span class="pt">O ficheiro de instalação (APK) assinado vai ser publicado aqui em breve.</span><span class="en">The signed installer (APK) will be published here soon.</span></p>
+    </div>
+    <span class="btn btn-light is-disabled" aria-disabled="true"><span class="pt">Em breve</span><span class="en">Coming soon</span></span>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap narrow">
+    <h2><span class="pt">Perguntas frequentes</span><span class="en">Questions</span></h2>
+    <details><summary><span class="pt">Consigo ver estados que não abri?</span><span class="en">Can I see statuses I did not open?</span></summary><p><span class="pt">Não. O WhatsApp só descarrega para o telemóvel os estados que visualizas, e o StatusGo só lê essa pasta.</span><span class="en">No. WhatsApp only downloads the statuses you view, and StatusGo only reads that folder.</span></p></details>
+    <details><summary><span class="pt">Porque é que a app não mostra o nome de quem publicou?</span><span class="en">Why does the app not show who posted?</span></summary><p><span class="pt">Os ficheiros de estado não trazem o nome do contacto. Tu dás o nome uma vez e o StatusGo sugere os outros ficheiros da mesma origem.</span><span class="en">Status files carry no contact name. You name it once and StatusGo suggests the other files from the same source.</span></p></details>
+    <details><summary><span class="pt">Funciona com o WhatsApp Business ou duplicado?</span><span class="en">Does it work with WhatsApp Business or a dual app?</span></summary><p><span class="pt">Sim. Nas definições podes incluir as pastas do WhatsApp Business e de apps duplicadas.</span><span class="en">Yes. In settings you can include the WhatsApp Business and dual-app folders.</span></p></details>
+    <details><summary><span class="pt">Está na Play Store?</span><span class="en">Is it on the Play Store?</span></summary><p><span class="pt">Ainda não. A primeira versão pública será um APK assinado, publicado nesta página.</span><span class="en">Not yet. The first public release will be a signed APK, published on this page.</span></p></details>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="brand"><img src="assets/icon-64.png" width="28" height="28" alt=""><span>StatusGo</span></div>
+    <p><span class="pt">Feito por Daniel Marcos</span><span class="en">Built by Daniel Marcos</span> · <a href="https://danielpro.dev">danielpro.dev</a></p>
+    <p><span class="pt">StatusGo não é afiliado ao WhatsApp nem à Meta.</span><span class="en">StatusGo is not affiliated with WhatsApp or Meta.</span> · © 2026</p>
+  </div>
+</footer>
+<script src="js/main.js" defer></script>
+</body>
 </html>
