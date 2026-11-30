@@ -1,13 +1,8 @@
-# site-template — sites novos em *.danielpro.dev
+# statusgo-site
 
-Modelo para o Dots (Codex) criar e publicar um site estático novo sozinho.
+Website do StatusGo — https://statusgo.danielpro.dev
 
-## 3 passos do Daniel
-1. **GitHub → New repository → Repository template: `danielcodemoz/site-template`**, escolhe um nome e deixa **Public**.
-2. **Codex → Environments → Create environment** para esse repositório.
-3. **Escreve a tarefa** no Codex (ex.: "Constrói o site de X e publica em x.danielpro.dev").
+Site estático (HTML/CSS/JS), PT-MZ e EN, tema claro/escuro. Publicado pelo fluxo `site-template`
+(`danielpro-site.json` → `statusgo`). Capturas em `assets/shots/` são da app 1.1.0 com imagens de exemplo.
 
-O Dots lê o `AGENTS.md`, põe o subdomínio em `danielpro-site.json`, abre o PR num ramo `codex/...`,
-o workflow faz o merge e o servidor publica em poucos minutos com HTTPS.
-
-Para desligar a criação automática no servidor: `systemctl disable --now novo-site-auto.timer`.
+O botão de download fica "Em breve" até existir um APK de release assinado (GitHub Release público).
